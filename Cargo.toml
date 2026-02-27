@@ -1,0 +1,31 @@
+[package]
+name = "xllgen"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Proc-macro helpers for generating Excel XLL wrappers using xll-rs."
+repository = "https://github.com/jesse-anderson/xllgen"
+readme = "README.md"
+keywords = ["excel", "xll", "ffi", "udf", "proc-macro"]
+categories = ["api-bindings", "development-tools::ffi"]
+include = [
+    "Cargo.toml",
+    "src/**",
+    "README.md",
+    "LICENSE-*",
+    "TYPE_MAPPING.md",
+    "examples/**",
+    "tests/**",
+]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
+
+[dev-dependencies]
+xll-rs = "0.1"
+trybuild = "1"
