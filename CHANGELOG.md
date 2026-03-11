@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2] - 2026-03-11
+
+### Fixed
+
+- Fix inverted `xlfRegister` return code check in generated `xlAutoOpen` — success (`XLRET_SUCCESS = 0`) was treated as failure, causing early abort after registering only the diagnostic function
+- Use `XLRET_SUCCESS` named constant instead of magic `0` in registration checks
+
 ## [0.1.1] - 2026-03-11
 
 ### Fixed

@@ -1,6 +1,6 @@
 [package]
 name = "xllgen"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Proc-macro helpers for generating Excel XLL wrappers using xll-rs."
@@ -27,5 +27,5 @@ quote = "1"
 syn = { version = "2", features = ["full"] }
 
 [dev-dependencies]
-xll-rs = "0.1"
+xll-rs = "0.1.1"
 trybuild = "1"

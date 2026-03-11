@@ -998,7 +998,7 @@ pub fn xll_auto_open(item: TokenStream) -> TokenStream {
                     "Registration errors (if any)",
                     &[],
                 );
-                if diag_ret == 0 {
+                if diag_ret.is_err() {
                     return 0;
                 }
             }
@@ -1048,7 +1048,7 @@ pub fn xll_auto_open(item: TokenStream) -> TokenStream {
                         export.help,
                         export.arg_help,
                     );
-                    if ret == 0 {
+                    if ret.is_err() {
                         if #reg_errors {
                             if let Ok(mut errs) = XLLGEN_REG_ERRORS.lock() {
                                 errs.push(format!(
