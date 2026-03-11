@@ -726,7 +726,7 @@ pub fn xll_bindgen(attr: TokenStream, item: TokenStream) -> TokenStream {
 
     let export = quote! {
         xll_rs::registry::XllExport {
-            rust_name: #rust_name,
+            rust_name: stringify!(#wrapper_name),
             base_name: #base_name,
             name: #name_lit,
             auto_name: #auto_name,

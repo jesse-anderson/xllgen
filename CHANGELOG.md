@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - 2026-03-11
+
+### Fixed
+
+- `rust_name` in `XllExport` now stores the wrapper symbol name (e.g. `xl_add`) instead of the bare Rust function name, fixing `xlfRegister` procedure lookup failures in `xlAutoOpen`
+
 ## [0.1.0] - 2026-02-26
 
 Initial release.
